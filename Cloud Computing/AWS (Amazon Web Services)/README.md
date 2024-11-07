@@ -1,7 +1,7 @@
 # AWS (Amazon Web Services)
 
 - [Типы инстансов Amazon EC2](https://aws.amazon.com/ru/ec2/instance-types/)
-
+  
 -------------------
 
 - [AWS Machine Learning Blog](https://aws.amazon.com/ru/blogs/machine-learning/)
@@ -38,6 +38,13 @@
 |[amazon-sagemaker-immersion-day](https://github.com/aws-samples/amazon-sagemaker-immersion-day)|Amazon SageMaker Immersion Day help customers and partners to provide end to end understanding of building ML use cases from feature engineering to understanding various in-built algorithm and Train , Tune and Deploy the ML model in production like scenario. It guides you to bring your own model and perform on-premise ML workload Lift-and-Shift to Amazon SageMaker platform. It further demonstrate advance concept like Model Debugging , Model Monitoring and AutoML and guide to evaluate your machine leaning workload through AWS ML Well-architect lens.|
 
 ## SageMaker Studio
+
+### Pipelines
+
+- [Pipelines](https://sagemaker.readthedocs.io/en/stable/workflows/pipelines/sagemaker.workflow.pipelines.html) - Amazon SageMaker Python SDK
+- [Promote pipelines in a multi-environment setup using Amazon SageMaker Model Registry, HashiCorp Terraform, GitHub, and Jenkins CI/CD](https://aws.amazon.com/ru/blogs/machine-learning/promote-pipelines-in-a-multi-environment-setup-using-amazon-sagemaker-model-registry-hashicorp-terraform-github-and-jenkins-ci-cd/)
+- [Promoting Code Across Environments for Reliable and Efficient Model Deployment](https://blog.ml6.eu/promoting-code-across-environments-for-reliable-and-efficient-model-deployment-1cbe3d970b4f)
+- [Getting started with Pytorch 2.0 and Hugging Face Transformers](https://www.philschmid.de/getting-started-pytorch-2-0-transformers)
 
 ### Write `.csv` file into S3 bucket
 
