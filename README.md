@@ -97,6 +97,7 @@
 |[Complete-Life-Cycle-of-a-Data-Science-Project](https://github.com/achuthasubhash/Complete-Life-Cycle-of-a-Data-Science-Project)| |
 |[Data Science Learning Path](https://github.com/data-folks/data-science-learning-path)|A complete guide to learn data science for beginners|
 |[Project Based Learning](https://github.com/practical-tutorials/project-based-learning/blob/master/README.md)|A list of programming tutorials in which aspiring software developers learn how to build an application from scratch. These tutorials are divided into different primary programming languages. Tutorials may involve multiple technologies and languages.|
+|[Global Salary Benchmarks 2026](https://github.com/Tivrin/global-salary-benchmarks-2026)|Open CC-BY-4.0 dataset (CSV/JSON) of employer-stated Data Science, AI, Engineering, and Finance compensation refreshed weekly from live company career sites.|
 
 # ⚙️ Tools
 
